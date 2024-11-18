@@ -67,6 +67,7 @@ Some new recipes have been added for vanilla items, and some vanilla recipes hav
 * Four prismarine brick blocks can be crafted from four prismarine blocks. Prismarine bricks can also be cut from prismarine at a stonecutter.
 * Eight dark prismarine blocks can be crafted from eight prismarine blocks and a black dye.
 * Mud bricks and their variants can be cut from packed mud at a stonecutter.
+* Netherite gear can be reduced to a netherite scrap by smelting it in a furnace or blast furnace.
 * Blackstone and cobbled deepslate can now be used to craft dispensers, droppers, levers, observers, and pistons.
 * Bamboo blocks and stick bales can be used in place of logs for crafting campfires.
 * Purpur pillars are crafted with purpur blocks instead of purpur slabs.
