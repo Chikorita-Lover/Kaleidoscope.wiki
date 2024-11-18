@@ -49,6 +49,12 @@ Entities wearing boots or body armor enchanted with Feather Falling cannot tramp
 Enchantments can be added to the `kaleidoscope:prevents_farmland_trampling` enchantment tag to receive this functionality.
 </td></tr>
 <tr><td>
+<img src="https://github.com/user-attachments/assets/d6be64b5-13c0-487a-b28a-87e80ce5c55c" align="right" width=256>
+
+### Chestable striders
+Your adorable Nether friend can now be equipped with a chest, making Nether exploration even better.
+</td></tr>
+<tr><td>
 <img src="https://github.com/user-attachments/assets/ca2d4dd4-a45c-4a60-bf05-65c05ce8dd9d" align="right" width=256>
 
 ### Enhanced mangrove roots
