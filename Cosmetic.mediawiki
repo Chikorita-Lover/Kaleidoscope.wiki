@@ -1,0 +1,35 @@
+{|
+| <img src="https://github.com/user-attachments/assets/b7f6bcef-11d4-4048-b900-6dba1e6a1334">
+| == Nether wood boats ==
+Boats can be crafted from crimson and warped planks. These boats are immune to burning, but will sink if left in lava.
+|-
+| <img src="https://github.com/user-attachments/assets/317fa960-7d9f-4d93-a692-71fdb80ee6b6">
+| == Banners on boats ==
+Banners can be placed on boats and rafts. Any equipped banners can be recovered by destroying the boat or using shears.
+|-
+| <img src="https://github.com/user-attachments/assets/ff1bd723-c2e6-4e51-9e88-e2cb21f10e7c">
+| == Firefly particles ==
+Firefly-like particles can be observed in several different forest biomes at night during the new moon and waxing crescent.
+<br>
+<br>
+The blocks that fireflies can spawn on are listed under the "kaleidoscope:fireflies_spawnable_on" block tag. The biomes that firefly particles may spawn in are listed under the "kaleidoscope:spawns_fireflies" biome tag.
+|-
+| <img src="https://github.com/user-attachments/assets/bb0c771b-0468-40ef-9f8f-4767abe58a26">
+| == More instruments ==
+A new saxophone instrument can be played on a note block when placed on any copper block or a lightning rod.
+<br>
+<br>
+Additionally, the didgeridoo instrument can be made with a carved pumpkin or jack o'lantern, and the cow bell instrument can be made with soul soil.
+|-
+| <img src="https://github.com/user-attachments/assets/389e1f3d-ec85-44c5-9e70-7d1131065593">
+| == Infiniburning blocks of coal ==
+Blocks of coal now burn when on fire indefinitely, alongside the newly-introduced blocks of charcoal.
+|-
+| <img src="https://github.com/user-attachments/assets/410cc523-ebef-483b-ad31-d15358409210">
+| == Cake visual effects ==
+Eating a cake now produces sound and particle effects.
+|-
+| <img src="https://github.com/user-attachments/assets/947ef1f2-fb7c-40be-a361-b471ac9665d0">
+| == Ender dragon-immune blocks ==
+All End stone-related blocks, including polished End stone and End stone bricks, are immune to the Ender dragon's destructive behavior.
+|}
