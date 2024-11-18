@@ -114,8 +114,4 @@ These conversions are handled with a new "kaleidoscope:cracking" recipe type; cr
 | <img src="https://github.com/user-attachments/assets/ab3e738b-e0fa-44aa-9ab3-fc4e403180a3">
 | == Mineable cacti ==
 Cacti can now be mined faster using hoes.
-|-
-| <img src="https://github.com/user-attachments/assets/389e1f3d-ec85-44c5-9e70-7d1131065593">
-| == Infiniburning blocks of coal ==
-Blocks of coal now burn when on fire indefinitely, alongside the newly-introduced blocks of charcoal.
 |}
