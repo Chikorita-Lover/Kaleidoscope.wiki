@@ -1,5 +1,5 @@
 <img src="https://github.com/user-attachments/assets/5d618245-0028-4369-9ecd-77b374094775" align="center">
 ; <div align="center">Welcome to the Kaleidoscope Wiki!</div>
-<div align="center">• [[Construction]] • [[Cosmetic]] • [[Utility]] •</div>
+<div align="center">• [[Construction]] • [[Cosmetic]] • [[Tweaks]] • [[Utility]] •</div>
 <br>
 Kaleidoscope is a vanilla+ ''Minecraft'' mod that adds an assortment of new quality-of-life items and enhancements to the base game. Use a kiln to smelt all the bricks and glass in the world, construct fireworks with the new fireworks table, build a temple from new calcite blocks, or scrape all the moss off of your favorite blocks. You can do all this and more with Kaleidoscope!
