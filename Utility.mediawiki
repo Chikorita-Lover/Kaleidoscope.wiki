@@ -52,6 +52,10 @@ More items have had their max stack size increased to 64:
 | == More fire-resistant items ==
 Blaze rods, blaze powder, and magma cream are all immune to burning in fire and lava.
 |-
+| <img src="https://github.com/user-attachments/assets/343c8948-4170-4185-853d-bd1904806179">
+| == Tools in dispensers ==
+Axes, shovels, and hoes can all be used in a dispenser to scrape copper, create paths, till dirt, etc.
+|-
 | <img src="https://github.com/user-attachments/assets/d6be64b5-13c0-487a-b28a-87e80ce5c55c">
 | == Chestable striders ==
 Your adorable Nether friend can now be equipped with a chest, making Nether exploration even better.
@@ -88,6 +92,10 @@ Muddy mangrove roots can be scooped with any shovel to convert them to mangrove 
 <br>
 Additionally, normal mangrove roots can now be placed along the cardinal directions, like their muddy counterparts.
 |-
+| <img src="https://github.com/user-attachments/assets/810d9504-af4d-47e4-98d7-e7f9ca376e41">
+| == Lighter cookies ==
+Cookies can be eaten much faster than other foods, just like dried kelp.
+|-
 | <img src="https://github.com/user-attachments/assets/56b2cd2e-6ed6-4baa-9769-6abaa26d1509">
 | == Camel drops ==
 Camels can now be milked, just like cows and goats. Additionally, they may drop leather upon death.
@@ -99,6 +107,10 @@ Goats now drop raw mutton upon death, or cooked mutton if on fire.
 | <img src="https://github.com/user-attachments/assets/5c536361-c9eb-4e4f-a879-b1b489001944">
 | == Additional wandering trader offers ==
 Wandering traders have a few more wares to offer to you this time around, such as bamboo, pink petals, and buckets of tadpoles.
+|-
+| <img src="https://github.com/user-attachments/assets/ae38a109-d591-4971-b6ee-fff53fc7022c">
+| == Reverting lodestone compasses ==
+Lodestone compasses can be reverted back to normal compasses at a grindstone.
 |-
 | <img src="https://github.com/user-attachments/assets/18f6b687-453c-46f6-bf67-a1fef92c538a">
 | == Chains hold blocks ==
