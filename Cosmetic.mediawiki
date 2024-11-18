@@ -1,4 +1,11 @@
 {|
+| <img src="https://github.com/user-attachments/assets/c9c0b906-99ba-45ab-b178-de0de63a1298">
+| == Minecarts with jukeboxes ==
+Jukeboxes can be put in minecarts to play music discs while you ride the rails. Allays and parrots will dance to minecarts with jukeboxes as they do with jukeboxes.
+<br>
+<br>
+Like with jukeboxes, hoppers can be used to automate playing music discs with minecarts with jukeboxes.
+|-
 | <img src="https://github.com/user-attachments/assets/b7f6bcef-11d4-4048-b900-6dba1e6a1334">
 | == Nether wood boats ==
 Boats can be crafted from crimson and warped planks. These boats are immune to burning, but will sink if left in lava.
@@ -13,6 +20,10 @@ Firefly-like particles can be observed in several different forest biomes at nig
 <br>
 <br>
 The blocks that fireflies can spawn on are listed under the "kaleidoscope:fireflies_spawnable_on" block tag. The biomes that firefly particles may spawn in are listed under the "kaleidoscope:spawns_fireflies" biome tag.
+|-
+| <img src="https://github.com/user-attachments/assets/c1dea9e9-445d-4d75-9b7f-045f2bf3dea9">
+| == More disc fragments ==
+Disc fragments for the Pigstep music disc can be obtained through bartering with piglins, making the Pigstep music disc renewable.
 |-
 | <img src="https://github.com/user-attachments/assets/bb0c771b-0468-40ef-9f8f-4767abe58a26">
 | == More instruments ==
