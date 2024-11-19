@@ -27,7 +27,7 @@ Additional features and uses have been given to shears:
 Blaze rods, blaze powder, and magma cream are all immune to burning in fire and lava.
 </td></tr>
 <tr><td>
-<img src="https://github.com/user-attachments/assets/c08ac9c5-891c-4cd5-bead-28c89a143c87" align="right" width=256>
+<img src="https://github.com/user-attachments/assets/12f5ee25-de21-4050-96ae-e96973e94f70" align="right" width=256>
 
 ### Added and changed recipes
 Some new recipes have been added for vanilla items, and some vanilla recipes have been changed:
@@ -55,7 +55,7 @@ Enchantments can be added to the `kaleidoscope:prevents_farmland_trampling` ench
 Your adorable Nether friend can now be equipped with a chest, making Nether exploration even better.
 </td></tr>
 <tr><td>
-<img src="https://github.com/user-attachments/assets/ca2d4dd4-a45c-4a60-bf05-65c05ce8dd9d" align="right" width=256>
+<img src="https://github.com/user-attachments/assets/0a615d78-ca99-4005-a886-c67b7a01ee2d" align="right" width=256>
 
 ### Enhanced mangrove roots
 Muddy mangrove roots can be scooped with any shovel to convert them to mangrove roots, dropping a block of mud in the process.
