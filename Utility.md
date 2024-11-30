@@ -60,8 +60,10 @@ Lodestone compasses can be reverted back to normal compasses at a grindstone.
 <tr><td>
 <img src="https://github.com/user-attachments/assets/18f6b687-453c-46f6-bf67-a1fef92c538a" align="right" width=256>
 
-### Chains hold blocks
-Chains can hold certain gravity-affected blocks when placed vertically, like sand, anvils, and the dragon egg.
+### Chains hoist blocks
+Chains can hoist gravity-affected blocks when placed vertically, like sand, anvils, scaffolding, and the dragon egg. Primed TNT can also be held in the air using chains.
+
+Chains and ropes from other mods are also given this functionality through the `kaleidoscope:hoists_falling_blocks` block tag.
 </td></tr>
 <tr><td>
 <img src="https://github.com/user-attachments/assets/d43a756f-9852-4ab3-9a30-6bd5112e64ad" align="right" width=256>
