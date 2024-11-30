@@ -70,7 +70,7 @@ Several vanilla blocks have received stair, slab, and wall variants. Terracotta 
 
 ### Cracked bricks
 More cracked bricks have been added as variants for vanilla blocks. More cracked bricks can be found in vanilla structures as well:
-- Cracked tuff bricks are found in trial chambers.
+- Cracked tuff bricks are found in trial chambers *(1.21.0+ only)*.
 - Cracked mud bricks are found in trail ruins.
 - Normal cracked Nether bricks are found in Nether fortresses.
 - Cracked End stone bricks are found in End cities.
