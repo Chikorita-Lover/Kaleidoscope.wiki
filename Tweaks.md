@@ -8,6 +8,8 @@ More items have had their max stack size increased to 64:
 - All signs
 - Music discs
 - Banners and banner patterns
+- Armor stands
+- Written books
 </td></tr>
 <tr><td>
 <img src="https://github.com/user-attachments/assets/3fa9e26a-939a-48b5-b356-47f5bda398f0" align="right" width=256>
@@ -35,6 +37,7 @@ Some new recipes have been added for vanilla items, and some vanilla recipes hav
 - Four prismarine brick blocks can be crafted from four prismarine blocks. Prismarine bricks can also be cut from prismarine at a stonecutter.
 - Eight dark prismarine blocks can be crafted from eight prismarine blocks and a black dye.
 - Mud bricks and their variants can be cut from packed mud at a stonecutter.
+- Two Nether brick fences can be cut from Nether bricks at a stonecutter.
 - Netherite gear can be reduced to a netherite scrap by smelting it in a furnace or blast furnace.
 - Blackstone and cobbled deepslate can now be used to craft dispensers, droppers, levers, observers, and pistons.
 - Bamboo blocks and stick bales can be used in place of logs for crafting campfires.
@@ -55,6 +58,12 @@ Enchantments can be added to the `kaleidoscope:prevents_farmland_trampling` ench
 Your adorable Nether friend can now be equipped with a chest, making Nether exploration even better.
 </td></tr>
 <tr><td>
+<img src="https://github.com/user-attachments/assets/14960f60-e702-4807-ab73-c91a5a4d21b9" align="right" width=256>
+
+### Extendable ladders
+Ladders can be extended up or down (depending on the direction you are looking in) by using other ladders on them, just like scaffolding.
+</td></tr>
+<tr><td>
 <img src="https://github.com/user-attachments/assets/0a615d78-ca99-4005-a886-c67b7a01ee2d" align="right" width=256>
 
 ### Enhanced mangrove roots
@@ -69,7 +78,7 @@ Additionally, normal mangrove roots can now be placed along the cardinal directi
 Cookies can be eaten much faster than other foods, just like dried kelp.
 </td></tr>
 <tr><td>
-<img src="https://github.com/user-attachments/assets/56b2cd2e-6ed6-4baa-9769-6abaa26d1509" align="right" width=256>
+<img src="https://github.com/user-attachments/assets/0f85503f-4b7a-4b24-9dbc-dfa4b6f4a814" align="right" width=256>
 
 ### Camel drops
 Camels can now be milked, just like cows and goats. Additionally, they may drop leather upon death.
